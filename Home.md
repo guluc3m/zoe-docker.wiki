@@ -38,7 +38,7 @@ WIP
 
 # FAQ
 
-## ## wait-for-rabbitmq.sh missing
+## wait-for-rabbitmq.sh missing
 
 In case you get this problem when starting the containers do (step 5 or `docker-compose up`):
 
