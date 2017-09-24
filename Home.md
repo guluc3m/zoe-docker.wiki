@@ -20,7 +20,8 @@ Run init the agents, except the shell, which has to be start after.
 
     `$> docker-compose run zoe-agent-shell`
 
-6. Do your stuff 
+6. Do your stuff
+
 
 ***
 
@@ -33,3 +34,14 @@ WIP
 # Run
 
 WIP
+
+
+# FAQ
+
+## ## wait-for-rabbitmq.sh missing
+
+In case you get this problem when starting the containers do (step 5 or `docker-compose up`):
+
+`$> docker pull voiser/zoe-agent:v3`
+
+Then, you can either go to step 5 or repeat `docker-compose up`
