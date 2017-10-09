@@ -1,11 +1,7 @@
 # Installation
 1. Install docker-compose [(here)](https://docs.docker.com/compose/install/).
-2. Install Pika via Pip.
-
-    `$> sudo pip install pika`
-
-3. Clone [this repo](https://github.com/guluc3m/zoe).
-4. Inside the folder, run the next docker-compose commands:
+2. Clone [this repo](https://github.com/guluc3m/zoe).
+3. Inside the folder, run the next docker-compose commands:
 
 
     `$> docker-compose build`
@@ -16,11 +12,11 @@ Build will download the other Zoe repositories and things necessary to run.
 
 Run init the agents, except the shell, which has to be start after.
 
-5. Start the Zoe-Agent-Shell.
+4. Without closing it, open another shell and start the Zoe-Agent-Shell.
 
     `$> docker-compose run zoe-agent-shell`
 
-6. Do your stuff
+5. Now you can pass messages to rabbitmq. Do your stuff
 
 
 ***
