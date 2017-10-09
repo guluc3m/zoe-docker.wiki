@@ -1,5 +1,5 @@
 # Installation
-1. Install docker-compose [(here)](https://docs.docker.com/compose/install/).
+1. Install docker-compose [(here)](https://docs.docker.com/compose/install/). You'll have to install docker-ce before docker-compose!
 2. Clone [this repo](https://github.com/guluc3m/zoe).
 3. Inside the folder, run the next docker-compose commands:
 
