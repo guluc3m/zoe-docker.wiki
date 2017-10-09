@@ -1,8 +1,8 @@
 # Installation
 1. Install docker-compose [(here)](https://docs.docker.com/compose/install/). You'll have to install docker-ce before docker-compose!
 2. Clone [this repo](https://github.com/guluc3m/zoe).
+3. Execute download.sh. This will download zoe's agents.
 3. Inside the folder, run the next docker-compose commands:
-
 
     `$> docker-compose build`
 
@@ -16,7 +16,7 @@ Run init the agents, except the shell, which has to be start after.
 
     `$> docker-compose run zoe-agent-shell`
 
-5. Now you can pass messages to rabbitmq. Do your stuff
+5. Now you can pass intents to rabbitmq. Do your stuff.
 
 
 ***
