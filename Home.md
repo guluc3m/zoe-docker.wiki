@@ -24,11 +24,11 @@ Run initialize the agents, except the shell, which has to be started after.
 
 # Create
 
-##Agents
+## Agents
 
 WIP
 
-##Intent format
+## Intent format
 
 WIP
 
