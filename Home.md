@@ -74,6 +74,10 @@ The rest of the intent can have the fields and values you want for your purposes
 
 And remember, the intents are send in the `return` statement.
 
+# Run your new Agent
+
+WIP
+
 # FAQ
 
 ## wait-for-rabbitmq.sh missing
