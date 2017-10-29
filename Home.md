@@ -26,18 +26,53 @@ Run initialize the agents, except the shell, which has to be started after.
 
 ## Agents
 
-WIP
+To create a new agent you can simply copy any of the existing agents, e.g. agent-mail, and change its name.
+Now you have a new "agent" with the following folder structure:
+
+* src
+  * agent.py
+* Dockerfile
+* LICENSE
+* pip-requirements.txt
+
+From this files, you should only modify "agent.py" unless you want to use a non-standar python library, in that case, you have to add that library into "pip-requirements".
+
+Agent.py it's your agent. You'll have to include the zoe library:
+
+    from zoe import *
+
+Now, to specify what class you must write the next decorator before the ``class` statement:
+
+    @Agent('<name of your agent>')
+
+For convention, the class name will have the following structure:
+
+    <Name>Agent
+
+Now you have your class declare as a Zoe Agent, you can specify which functions will be execute when receive a intent for this agent. To do that you have write this type of decorator before the function statement.
+
+    @Intent('<agentName>.<function>')
+
+Again, for convention the intent name will be: <the name of the agent> dot <function name>
+
+Finally we only have to define the intent you send to the RabbitMQ pipeline. This will be explain in the next section [[Intent format. | #Intent format]]
 
 ## Intent format
 
-WIP
+Intents are like JSON messages, but more coolers because they are called Intents and not JSON. E.g:
 
-***
+    {
+        'intent': 'mail.send',
+        'recipient': user,
+        'subject': subject,
+        'body': text
+    }
 
-# Run
+If you want send a intent to execute some function, the intent must have the `intent` field. The value in the `intent` field must be the same you wrote in the Intent decorator, remember: `'<agentName>.<function>'`.
 
-WIP
+The rest of the intent can have the fields and values you want for your purposes.
 
+And remember, the intents are send in the `return` statement.
 
 # FAQ
 
