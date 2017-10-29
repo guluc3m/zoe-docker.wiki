@@ -55,7 +55,7 @@ Now you have your class declare as a Zoe Agent, you can specify which functions 
 
 Again, for convention the intent name will be: <the name of the agent> dot <function name>
 
-Finally we only have to define the intent you send to the RabbitMQ pipeline. This will be explain in the next section [[Intent format. | #Intent format]]
+Finally we only have to define the intent you send to the RabbitMQ pipeline. This will be explain in the next section Intent format (next).
 
 ## Intent format
 
@@ -76,7 +76,18 @@ And remember, the intents are send in the `return` statement.
 
 # Run your new Agent
 
-WIP
+To start your new Agent, go to your Zoe folder (the one with the rabbitmq folder and all the agents) and modify the `docker-compose.yml`.
+
+You can simply copy any of the other services and change the service name and the build path. E.g for the monkey island insult agent the text will be: 
+
+    zoe-agent-insult:
+        build: ./zoe-agent-insult
+        depends_on:
+          - rabbitmq
+        environment:
+          RABBITMQ_URL: "amqp://zoe:zoe@rabbitmq:5672/%2F"
+
+Notice that I only changed 2 things: The service name, and the build path. There's no need to change more unless you know what are you doing.
 
 # FAQ
 
@@ -87,3 +98,5 @@ In case you get this problem when starting the containers do (step 5 or `docker-
 `$> docker pull voiser/zoe-agent:v3`
 
 Then, you can either go to step 5 or repeat `docker-compose up`
+
+Other solution is reinstall all docker (CE and Compose)
