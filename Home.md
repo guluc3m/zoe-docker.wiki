@@ -89,6 +89,8 @@ You can simply copy any of the other services and change the service name and th
 
 Notice that I only changed 2 things: The service name, and the build path. There's no need to change more unless you know what are you doing.
 
+Now you only need to repeat the build and up commands of docker-compose and ready to go!
+
 # FAQ
 
 ## wait-for-rabbitmq.sh missing
