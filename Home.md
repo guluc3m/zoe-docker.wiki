@@ -55,9 +55,10 @@ Now you have your class declare as a Zoe Agent, you can specify which functions 
 
 Again, for convention the intent name will be: <the name of the agent> dot <function name>
 
-Finally we only have to define the intent you send to the RabbitMQ pipeline. This will be explain in the next section Intent format (next).
+Finally we only have to define the intent you send to the RabbitMQ pipeline. This will be explain in the next section [[Intent format|intent-format]] (next).
 
-## Intent format
+Intent format
+-----------
 
 Intents are like JSON messages, but more coolers because they are called Intents and not JSON. E.g:
 
