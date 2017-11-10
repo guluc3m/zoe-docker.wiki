@@ -1,4 +1,4 @@
-# Installation
+# Installation -- *BEFORE KAFKA*
 0. Install docker-ce [(here)](https://docs.docker.com/engine/installation/linux/docker-ce/debian/)
 1. Install docker-compose [(here)](https://docs.docker.com/compose/install/).
 2. Clone [this repo](https://github.com/guluc3m/zoe).
